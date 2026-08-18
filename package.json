@@ -1,0 +1,14 @@
+{
+  "name": "typescript-vehicle",
+  "version": "1.0.0",
+  "description": "TypeScript Vehicle interface and Car class exercise",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node index.js",
+    "dev": "tsc && node index.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
